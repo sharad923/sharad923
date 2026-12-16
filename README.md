@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**sharad923/sharad923** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Sharad Pandey 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  Aspiring Software Engineer | Full Stack Developer
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Computer Science Undergraduate
+- 💻 Interested in Software Development and Backend Engineering
+- 🌱 Currently learning Backend Development and GenAI
+- 🧠 Practicing Data Structures and Algorithms in C++
+- 🚀 Building projects using the MERN Stack
+
+### 🛠️ Tech Stack
+
+- **Languages:** C++, JavaScript, Java, SQL
+- **Frontend:** HTML, CSS, React.js
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB, MySQL
+- **Tools:** Git, GitHub, VS Code
+
+### 📌 Connect With Me
+
+- **LinkedIn:** https://www.linkedin.com/in/sharad-pandey-42979a32a/
+- **Portfolio:** https://portfolio-avc2.vercel.app/
+- **GitHub:** https://github.com/sharad923
