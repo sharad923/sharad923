@@ -164,3 +164,17 @@ Hey! I'm **Sharad Pandey**, a Computer Science undergraduate passionate about so
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=110&section=footer"/>
 
 </div>
+
+
+<h2 align="center">🐍 My Contribution Graph</h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/sharad923/sharad923/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/sharad923/sharad923/output/github-snake.svg">
+    <img alt="Contribution Snake"
+      src="https://raw.githubusercontent.com/sharad923/sharad923/output/github-snake.svg">
+  </picture>
+</p>
