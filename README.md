@@ -141,7 +141,7 @@ Hey! I'm **Sharad Pandey**, a Computer Science undergraduate passionate about so
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://portfolio-avc2.vercel.app/">
+<a href="https://sharad923.github.io/sharad-portfolio/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
